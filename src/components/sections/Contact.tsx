@@ -21,7 +21,7 @@ const socials = [
   {
     label: "Curiculum Vitae",
     value: "potofolio-rose.vercel.app",
-    href: "https://potofolio-rose.vercel.app/",
+    href: "https://drive.google.com/file/d/1Cj5YSHL3pBvHMWa6A2aWEOX3sEPAPBNB/view?usp=drive_link",
   },
   {
     label: "LinkedIn",
